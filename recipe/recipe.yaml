@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: manuscript-guard
-  version: "0.2.560"
+  version: "0.2.562"
 
 package:
   name: ${{ name }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/manuscript-guard/manuscript_guard-${{ version }}.tar.gz
-  sha256: 5c4e1761147357f32ae9696dcef073ce6900bfaeef7d2544173d7681d15acee2
+  sha256: 00341132441a2b12eb956a32a78e167e10fbc323dc044b5a6bf7242f910bb0ed
 
 build:
   number: 0
